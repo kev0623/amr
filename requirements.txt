@@ -1,0 +1,7 @@
+mediapipe
+av
+numpy
+pandas
+matplotlib
+tqdm
+ipykernel

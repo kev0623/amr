@@ -1,0 +1,15 @@
+﻿condition,motion,handover_setting,light_setting,robot_script,example_video
+N01,等速,正常交接,待確認,constant_normal.py,001_N01.mp4
+E01,等速,提前釋放,待確認,constant_error_1.py,001_E01.mp4
+E02,等速,錯過交接,待確認,constant_error_2.py,001_E02.mp4
+E03,等速,延遲釋放,待確認,constant_error_3.py,001_E03.mp4
+N01_up,等速,正常交接,只有上燈,constant_normal.py,001_N01_up.mp4
+N01_down,等速,正常交接,只有下燈,constant_normal.py,001_N01_down.mp4
+N01_all,等速,正常交接,上下燈都開,constant_normal.py,001_N01_all.mp4
+N02,減速,正常交接,待確認,sudden_normal.py,001_N02.mp4
+E04,減速,提前釋放,待確認,sudden_error_1.py,001_E04.mp4
+E05,減速,錯過交接,待確認,sudden_error_2.py,001_E05.mp4
+E06,減速,延遲釋放,待確認,sudden_error_3.py,001_E06.mp4
+N02_up,減速,正常交接,只有上燈,sudden_normal.py,001_N02_up.mp4
+N02_down,減速,正常交接,只有下燈,sudden_normal.py,001_N02_down.mp4
+N02_all,減速,正常交接,上下燈都開,sudden_normal.py,001_N02_all.mp4
