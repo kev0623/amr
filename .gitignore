@@ -1,16 +1,17 @@
 # Python 虛擬環境與快取
 .venv/
 __pycache__/
+.pytest_cache/
 
 # MediaPipe 模型（執行時自動下載）
 models/
 
-# 影片與實驗資料（不放進公開 repo）
+# 影片與實驗資料（含受試者影像，不放進公開 repo）
 01_Raw_Videos/
 02_Landmarks_CSV/
 03_Trial_Annotations/
 04_Trial_Features/
-05test/
+05_Test_Videos/
 06_Test_Results/
 *.MOV
 *.mov
@@ -18,3 +19,9 @@ models/
 *.mp4
 *.avi
 *.mkv
+*.partial
+*.download
+
+# 簡報與個人筆記（可能含受試者畫面）
+*.pptx
+*.key
